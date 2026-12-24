@@ -4,9 +4,11 @@
 
 ## Hey, I’m Prit 👋
 
-I’m a computer science student who likes turning algorithms into things you can play with. The route in my banner comes from a question I explored in **OptiRoute**. If you close one street, how do two different algorithms find a way around it?
+I’m a computer science student building AI tools and interactive web apps with **Python**, **TypeScript**, and **React**. Away from the keyboard, I’m usually halfway through an anime arc or trying to beat a boss one more time. 🎮
 
-I work mostly in **Python** and **TypeScript**. I enjoy both sides of a project, from getting a model to run on a small server to building a React interface that makes the result easy to understand.
+I like the moment in a game when a familiar route gets blocked and you have to rethink the map. That’s something you can try in **OptiRoute**. Close a street, then watch A* and Dijkstra find their way around it.
+
+**Current side quest** · Getting AI models to run well on small servers. My latest experiment was fitting a résumé matcher into 512 MiB.
 
 ## Projects to explore
 
