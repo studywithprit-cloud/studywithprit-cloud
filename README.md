@@ -1,16 +1,18 @@
-[![Prit Bhatt — Player 01. A scarf flutters over a moonlit pixel city. Press start to open my portfolio.](./moonrise.svg)](https://kozmik-lojik-github-io.vercel.app/)
+[![Prit Bhatt — Player 01. A scarf flutters over a moonlit pixel city. Press start to play Midnight Delivery.](./moonrise.svg)](https://kozmik-lojik-github-io.vercel.app/#arcade)
 
 <p align="center">
-  <a href="https://kozmik-lojik-github-io.vercel.app/"><strong>▶ Start game</strong> · Portfolio</a>　 /　 <a href="#quest-log">Quest log</a>　 /　 <a href="https://www.linkedin.com/in/prit-bhatt-25a892348">LinkedIn ↗</a>
+  <a href="https://kozmik-lojik-github-io.vercel.app/"><strong>Portfolio ↗</strong></a>　 /　 <a href="https://kozmik-lojik-github-io.vercel.app/projects.html">All 14 projects</a>　 /　 <a href="#quest-log">Quest log</a>　 /　 <a href="https://www.linkedin.com/in/prit-bhatt-25a892348">LinkedIn ↗</a>
 </p>
 
 ## Hey, I’m Prit 🎮
 
 Computer science student. Anime fan. The kind of player who takes the long way around the map just to see what’s there.
 
-When I’m coding, I like figuring out what happens behind the screen. How does a character find a path when the bridge is out? How do you get a language model to run when you’ve only got 512 MiB? Those questions turned into two of the projects below.
+When I’m coding, I like figuring out what happens behind the screen. How does a game find the shortest path when the bridge is out? How do you get a language model to run when you’ve only got 512 MiB? I explored the first question in **OptiRoute** and turned it into a little browser game. The second became my **Résumé Match Explorer** experiment.
 
 I build with **Python, TypeScript and React**, mostly around applied AI, computer vision and interactive web apps.
+
+[![Midnight Delivery — play my three-map pathfinding game](./delivery.svg)](https://kozmik-lojik-github-io.vercel.app/#arcade)
 
 ## Quest log
 
