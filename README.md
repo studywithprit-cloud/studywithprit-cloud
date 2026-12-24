@@ -1,4 +1,4 @@
-[![Prit Bhatt — Player 01. A blond character in a green winter parka stands beside a cat in falling snow. Press start to play Midnight Delivery.](./winter-rooftop.svg)](https://kozmik-lojik-github-io.vercel.app/#arcade)
+[![Prit Bhatt — A blond figure in a green parka looks down a snowy forest trail. Play Midnight Delivery.](./forest-dusk.svg)](https://kozmik-lojik-github-io.vercel.app/#arcade)
 
 <p align="center">
   <a href="https://kozmik-lojik-github-io.vercel.app/"><strong>Portfolio ↗</strong></a>　 /　 <a href="https://kozmik-lojik-github-io.vercel.app/projects.html">All 14 projects</a>　 /　 <a href="#quest-log">Quest log</a>　 /　 <a href="https://www.linkedin.com/in/prit-bhatt-25a892348">LinkedIn ↗</a>
