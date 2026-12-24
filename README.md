@@ -1,34 +1,37 @@
-<img src="./route.svg" width="100%" alt="Prit Bhatt — Computer Science student building projects in applied AI, computer vision and full-stack development">
+[![Prit Bhatt — Player 01. A scarf flutters over a moonlit pixel city. Press start to open my portfolio.](./moonrise.svg)](https://kozmik-lojik-github-io.vercel.app/)
 
-[**Portfolio ↗**](https://kozmik-lojik-github-io.vercel.app/)　 ·　 [**LinkedIn ↗**](https://www.linkedin.com/in/prit-bhatt-25a892348)　 ·　 [**All repositories ↗**](https://github.com/studywithprit-cloud?tab=repositories)
+<p align="center">
+  <a href="https://kozmik-lojik-github-io.vercel.app/"><strong>▶ Start game</strong> · Portfolio</a>　 /　 <a href="#quest-log">Quest log</a>　 /　 <a href="https://www.linkedin.com/in/prit-bhatt-25a892348">LinkedIn ↗</a>
+</p>
 
-## Hey, I’m Prit 👋
+## Hey, I’m Prit 🎮
 
-I’m a computer science student building AI tools and interactive web apps with **Python**, **TypeScript**, and **React**. Away from the keyboard, I’m usually halfway through an anime arc or trying to beat a boss one more time. 🎮
+Computer science student. Anime fan. The kind of player who takes the long way around the map just to see what’s there.
 
-I like the moment in a game when a familiar route gets blocked and you have to rethink the map. That’s something you can try in **OptiRoute**. Close a street, then watch A* and Dijkstra find their way around it.
+When I’m coding, I like figuring out what happens behind the screen. How does a character find a path when the bridge is out? How do you get a language model to run when you’ve only got 512 MiB? Those questions turned into two of the projects below.
 
-**Current side quest** · Getting AI models to run well on small servers. My latest experiment was fitting a résumé matcher into 512 MiB.
+I build with **Python, TypeScript and React**, mostly around applied AI, computer vision and interactive web apps.
 
-## Projects to explore
+## Quest log
 
-| Project | Try this |
-| :--- | :--- |
-| [**OptiRoute**](https://github.com/studywithprit-cloud/optiroute) | Block a road and compare how A* and Dijkstra reroute a delivery. [See the routing tests](https://github.com/studywithprit-cloud/optiroute/blob/main/src/engine/simulation.test.ts) |
-| [**Résumé Match Explorer**](https://github.com/studywithprit-cloud/resume-match-explorer) | Compare the same sample résumé with two job descriptions. [Try the API](https://ai-resume-screener-pm7d.onrender.com/docs) |
-| [**Guardian AI**](https://github.com/studywithprit-cloud/guardian-ai) | Follow a simulated trade through risk checks and see how a Solidity contract handles a repeated instruction. [Read the tests](https://github.com/studywithprit-cloud/guardian-ai/blob/main/contracts/test/RiskRouter.test.js) |
-| [**VoteFlow**](https://github.com/studywithprit-cloud/voteflow) | Create a poll, cast a vote, then try voting again from the same account. |
-| [**AquaVision Dashboard**](https://github.com/studywithprit-cloud/aquavision-dashboard) | Explore sample water sensor readings and compare the dashboard on mobile and desktop. |
-| [**Business Card Studio**](https://github.com/studywithprit-cloud/business-card-studio) | Change your contact details and watch the card preview update as you type. |
+| Stage | Pick a project | Your move |
+| :---: | :--- | :--- |
+| 01 | [**OptiRoute**](https://github.com/studywithprit-cloud/optiroute) | Close a street and watch A* and Dijkstra race to find a detour. |
+| 02 | [**Guardian AI**](https://github.com/studywithprit-cloud/guardian-ai) | Try replaying a signed trade in the [contract tests](https://github.com/studywithprit-cloud/guardian-ai/blob/main/contracts/test/RiskRouter.test.js). See what stops it. |
+| 03 | [**Résumé Match Explorer**](https://github.com/studywithprit-cloud/resume-match-explorer) | Give the [live API](https://ai-resume-screener-pm7d.onrender.com/docs) one sample résumé and two very different jobs. Compare the scores. |
+| 04 | [**VoteFlow**](https://github.com/studywithprit-cloud/voteflow) | Make a poll for your next anime night. Try voting twice. |
+| 05 | [**AquaVision Dashboard**](https://github.com/studywithprit-cloud/aquavision-dashboard) | Explore sample water sensor readings on desktop and mobile. |
+| 06 | [**Business Card Studio**](https://github.com/studywithprit-cloud/business-card-studio) | Build a card for your online alias and watch it update as you type. |
 
-## Getting MiniLM to fit in 512 MiB
+### 🕹️ Boss cleared · The 512 MiB limit
 
-My résumé matcher ran out of memory on Render before it could serve its first request. I kept the same MiniLM model, switched inference to ONNX Runtime, and separated the API dependencies from the Streamlit interface.
+My résumé matcher kept running out of memory before it could handle a single upload. I wanted to keep the same MiniLM model and the same scores, so I switched to ONNX Runtime and separated the API from the Streamlit interface.
 
-The local API peaked at **228 MiB** during **25 PDF uploads**. Across **64 synthetic résumé–job pairs**, the ONNX and PyTorch scores matched to two decimal places. That experiment measured how well the switch preserved scores. It doesn’t tell us how someone would perform in a job.
+- **228 MiB** peak memory in a local test with 25 PDF uploads.
+- **64/64** synthetic résumé–job pairs matched the original PyTorch scores to two decimal places.
 
-[Explore the ONNX code](https://github.com/studywithprit-cloud/resume-match-explorer/blob/main/src/embedder.py) · [Run the comparison](https://github.com/studywithprit-cloud/resume-match-explorer/blob/main/tests/benchmark.py)
+[See the code](https://github.com/studywithprit-cloud/resume-match-explorer/blob/main/src/embedder.py) · [Run the comparison](https://github.com/studywithprit-cloud/resume-match-explorer/blob/main/tests/benchmark.py)
 
 ---
 
-Working on computer vision, routing, or running models on small servers? [I’d love to compare notes.](https://www.linkedin.com/in/prit-bhatt-25a892348)
+**Co-op mode**　 Got a game mechanic you’ve always wanted to build, or an anime I should watch next? [Say hi on LinkedIn ↗](https://www.linkedin.com/in/prit-bhatt-25a892348)
