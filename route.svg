@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="312" viewBox="0 0 1080 312" role="img" aria-labelledby="title desc">
+<title id="title">Prit Bhatt</title>
+<desc id="desc">Applied AI, computer vision and full-stack development. A mint route crosses a midnight city map.</desc>
+<defs>
+ <linearGradient id="bg"><stop stop-color="#081321"/><stop offset="1" stop-color="#112c40"/></linearGradient>
+ <pattern id="city" width="84" height="70" patternUnits="userSpaceOnUse" x="14" y="44">
+  <rect x="4" y="4" width="44" height="62" rx="6" fill="#19394d"/>
+  <rect x="53" y="4" width="27" height="28" rx="4" fill="#204154"/>
+  <rect x="53" y="37" width="27" height="29" rx="4" fill="#19394d"/>
+ </pattern>
+ <linearGradient id="fade"><stop offset=".38" stop-color="#081321"/><stop offset=".64" stop-color="#081321" stop-opacity="0"/></linearGradient>
+ <clipPath id="edge"><rect width="1080" height="312" rx="24"/></clipPath>
+ <style>
+ .trace{stroke-dasharray:36 492;animation:drive 5s linear infinite}
+ @keyframes drive{to{stroke-dashoffset:-528}}
+ @media(prefers-reduced-motion:reduce){.trace{animation:none;display:none}}
+ </style>
+</defs>
+<g clip-path="url(#edge)">
+ <rect width="1080" height="312" fill="url(#bg)"/>
+ <rect x="380" width="700" height="312" fill="url(#city)"/>
+ <path d="M497 345L789 53Q800 42 814 42H1080M930 330V218L1080 68" fill="none" stroke="#0f293b" stroke-width="16"/>
+ <rect width="1080" height="312" fill="url(#fade)"/>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M686 184H854V64" stroke="#fca879" stroke-width="3" stroke-dasharray="5 9"/>
+  <path d="M807 177l14 14m0-14-14 14" stroke="#ff936c" stroke-width="5"/>
+  <path d="M602 236H686V184H770V114H854V64H958" stroke="#092235" stroke-width="16"/>
+  <path d="M602 236H686V184H770V114H854V64H958" stroke="#51e4c1" stroke-width="7"/>
+  <path class="trace" d="M602 236H686V184H770V114H854V64H958" stroke="#f3fffd" stroke-width="7"/>
+  <circle cx="602" cy="236" r="10" fill="#092235" stroke="#63f3d4" stroke-width="5"/>
+  <circle cx="958" cy="64" r="23" stroke="#5becc9" opacity=".4" stroke-width="2"/>
+  <circle cx="958" cy="64" r="11" fill="#63f3d4" stroke="#092235" stroke-width="4"/>
+ </g>
+ <g font-family="Consolas,monospace" font-weight="bold" fill="#62e6c9" font-size="17" letter-spacing="3">
+  <text x="60" y="78">COMPUTER SCIENCE STUDENT</text>
+ </g>
+ <g font-family="Segoe UI,Arial,sans-serif">
+  <text x="54" y="178" font-size="88" font-weight="700" letter-spacing="-4" fill="#f3faff">Prit Bhatt</text>
+  <text x="60" y="235" font-size="23" fill="#c6dbe8">Applied AI · Computer vision · Full-stack</text>
+ </g>
+</g></svg>

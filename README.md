@@ -1,22 +1,32 @@
-# Hi, I'm Prit Bhatt
+<img src="./route.svg" width="100%" alt="Prit Bhatt — Computer Science student building projects in applied AI, computer vision and full-stack development">
 
-I build web apps and simulations with Python, TypeScript, and React. I like projects where you can change one thing and see how the system responds. In OptiRoute, closing a single road can change the entire delivery route.
+[**Portfolio ↗**](https://kozmik-lojik-github-io.vercel.app/)　 ·　 [**LinkedIn ↗**](https://www.linkedin.com/in/prit-bhatt-25a892348)　 ·　 [**All repositories ↗**](https://github.com/studywithprit-cloud?tab=repositories)
 
-[Portfolio source](https://github.com/studywithprit-cloud/prit-portfolio) · [LinkedIn](https://www.linkedin.com/in/prit-bhatt-25a892348)
+## Hey, I’m Prit 👋
 
-## Selected projects
+I’m a computer science student who likes turning algorithms into things you can play with. The route in my banner comes from a question I explored in **OptiRoute**. If you close one street, how do two different algorithms find a way around it?
 
-| Project | What to explore | Built with |
-| --- | --- | --- |
-| [OptiRoute](https://github.com/studywithprit-cloud/optiroute) | Compare A* and Dijkstra on the same street grid, then block a road and watch the route change. | TypeScript, React |
-| [Guardian AI](https://github.com/studywithprit-cloud/guardian-ai) | Trace a simulated trade through risk checks and a smart contract that rejects replayed instructions. | FastAPI, Solidity, Hardhat |
-| [Résumé Match Explorer](https://github.com/studywithprit-cloud/resume-match-explorer) | Compare one sample résumé against two job descriptions and inspect the semantic similarity scores. | Python, PyTorch, Streamlit |
-| [VoteFlow](https://github.com/studywithprit-cloud/voteflow) | Create a poll and see how the API handles repeat votes from the same account. | React, Express, MongoDB |
-| [Business Card Studio](https://github.com/studywithprit-cloud/business-card-studio) | Edit contact details and see the card preview update as you type. | React, CSS |
-| [AquaVision Dashboard](https://github.com/studywithprit-cloud/aquavision-dashboard) | Explore a responsive water-monitoring dashboard with sample sensor readings. | React, Vite |
+I work mostly in **Python** and **TypeScript**. I enjoy both sides of a project, from getting a model to run on a small server to building a React interface that makes the result easy to understand.
 
-## A closer look
+## Projects to explore
 
-- [Routing tests](https://github.com/studywithprit-cloud/optiroute/blob/main/src/engine/simulation.test.ts) cover detours and unreachable destinations.
-- [Contract tests](https://github.com/studywithprit-cloud/guardian-ai/blob/main/contracts/test/RiskRouter.test.js) show how signed instructions are checked.
-- [The résumé matcher](https://github.com/studywithprit-cloud/resume-match-explorer/blob/main/src/matcher.py) shows how two embeddings become a similarity score.
+| Project | Try this |
+| :--- | :--- |
+| [**OptiRoute**](https://github.com/studywithprit-cloud/optiroute) | Block a road and compare how A* and Dijkstra reroute a delivery. [See the routing tests](https://github.com/studywithprit-cloud/optiroute/blob/main/src/engine/simulation.test.ts) |
+| [**Résumé Match Explorer**](https://github.com/studywithprit-cloud/resume-match-explorer) | Compare the same sample résumé with two job descriptions. [Try the API](https://ai-resume-screener-pm7d.onrender.com/docs) |
+| [**Guardian AI**](https://github.com/studywithprit-cloud/guardian-ai) | Follow a simulated trade through risk checks and see how a Solidity contract handles a repeated instruction. [Read the tests](https://github.com/studywithprit-cloud/guardian-ai/blob/main/contracts/test/RiskRouter.test.js) |
+| [**VoteFlow**](https://github.com/studywithprit-cloud/voteflow) | Create a poll, cast a vote, then try voting again from the same account. |
+| [**AquaVision Dashboard**](https://github.com/studywithprit-cloud/aquavision-dashboard) | Explore sample water sensor readings and compare the dashboard on mobile and desktop. |
+| [**Business Card Studio**](https://github.com/studywithprit-cloud/business-card-studio) | Change your contact details and watch the card preview update as you type. |
+
+## Getting MiniLM to fit in 512 MiB
+
+My résumé matcher ran out of memory on Render before it could serve its first request. I kept the same MiniLM model, switched inference to ONNX Runtime, and separated the API dependencies from the Streamlit interface.
+
+The local API peaked at **228 MiB** during **25 PDF uploads**. Across **64 synthetic résumé–job pairs**, the ONNX and PyTorch scores matched to two decimal places. That experiment measured how well the switch preserved scores. It doesn’t tell us how someone would perform in a job.
+
+[Explore the ONNX code](https://github.com/studywithprit-cloud/resume-match-explorer/blob/main/src/embedder.py) · [Run the comparison](https://github.com/studywithprit-cloud/resume-match-explorer/blob/main/tests/benchmark.py)
+
+---
+
+Working on computer vision, routing, or running models on small servers? [I’d love to compare notes.](https://www.linkedin.com/in/prit-bhatt-25a892348)
