@@ -8,6 +8,6 @@ I like starting with a question. Can a model trace the shoreline in a photo? Tha
 
 Away from the keyboard, I’m usually watching anime or taking every side quest before the main one. 🎮
 
-[Portfolio](https://kozmik-lojik-github-io.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/prit-bhatt-25a892348) · [Play Midnight Delivery](https://kozmik-lojik-github-io.vercel.app/#arcade)
+[Portfolio](https://kozmik-lojik-github-io.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/prit-bhatt-25a892348) · [All projects](https://kozmik-lojik-github-io.vercel.app/projects.html)
 
 <br clear="both">
