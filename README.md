@@ -1,6 +1,6 @@
 # 👋 Hey there, I’m Prit!
 
-<img align="right" width="45%" src="./coding.gif" alt="Anime coder typing by a snowy window">
+<a href="https://tenor.com/view/kaito-typing-gaming-programming-anime-gif-9051183"><img align="right" width="45%" src="https://media1.tenor.com/m/p0kz7NOqxTkAAAAC/kaito-typing.gif" alt="Kaito typing at a computer — GIF via Tenor"></a>
 
 I’m a computer science student who builds web apps and experiments with computer vision.
 
